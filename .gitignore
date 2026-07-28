@@ -1,0 +1,15 @@
+.superpowers/
+.worktrees/
+.npm-cache/
+.electron-cache/
+.electron-builder-cache/
+coverage/
+node_modules/
+dist/
+out/
+release/
+release-*/
+*.log
+*.tsbuildinfo
+tests/*
+2node_modules/*
